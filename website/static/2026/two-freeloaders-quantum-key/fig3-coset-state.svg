@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="282" viewBox="0 0 760 282" role="img" aria-labelledby="title desc">
+  <title id="title">A coset state drawn as a shifted line of strings, in the computational basis and in the Hadamard basis</title>
+  <desc id="desc">Left: in the computational basis, the coset state is a superposition of the strings on the line A shifted by s. The vector v is orthogonal to A, so all of these strings have the same inner product with v. Right: in the Hadamard basis, the same state is a superposition of the strings on the orthogonal line shifted by t, and all of them have the same inner product with u.</desc>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.8 L 9 5 L 0 9.2 z" fill="#4e5968"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.8 L 9 5 L 0 9.2 z" fill="#b2634a"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.8 L 9 5 L 0 9.2 z" fill="#2f6690"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.8 L 9 5 L 0 9.2 z" fill="#9fb4c8"/></marker>
+    <marker id="ahx" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0.8 L 9 5 L 0 9.2 z" fill="#aab3bd"/></marker>
+    <symbol id="person" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></symbol>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #1f2733; }
+      .title { font-size: 18px; font-weight: 600; }
+      .body { font-size: 16px; }
+      .small { font-size: 14px; fill: #55606e; }
+      .quantum { fill: #e6f0f9; stroke: #3f7397; stroke-width: 1.8; }
+      .plain { fill: #ffffff; stroke: #c4cbd4; stroke-width: 1.5; }
+      .program { fill: #fcf4f0; stroke: #b47b61; stroke-width: 1.5; }
+      .arrow { stroke: #4e5968; stroke-width: 2; fill: none; marker-end: url(#ah); }
+      .both { stroke: #4e5968; stroke-width: 2; fill: none; marker-end: url(#ah); marker-start: url(#ah); }
+      .wire { stroke: #4e5968; stroke-width: 2; fill: none; }
+      .split { stroke: #b2634a; stroke-width: 2; fill: none; marker-end: url(#ahr); }
+      .wall { stroke: #c0392b; stroke-width: 2; stroke-dasharray: 5 5; fill: none; }
+      .before { stroke: #2f6690; stroke-width: 4; fill: none; marker-end: url(#ahb); }
+      .after { stroke: #b2634a; stroke-width: 2.5; stroke-dasharray: 7 4; fill: none; marker-end: url(#ahr); }
+      .faint { stroke: #9fb4c8; stroke-width: 1.5; fill: none; marker-end: url(#ahg); }
+      .never { stroke: #9fb4c8; stroke-width: 2.5; stroke-dasharray: 7 4; fill: none; marker-end: url(#ahg); }
+      .greytext { fill: #8b95a1; }
+      .proj { stroke: #8b95a1; stroke-width: 1.3; stroke-dasharray: 3 4; fill: none; }
+      .axis { stroke: #aab3bd; stroke-width: 1.6; fill: none; marker-end: url(#ahx); }
+      .glyph { fill: #ffffff; }
+      .bluetext { fill: #2f6690; font-weight: 600; }
+    </style>
+  </defs>
+  <rect width="760" height="282" fill="#ffffff"/>
+  <text x="176" y="22" text-anchor="middle" class="title">computational basis</text>
+  <path d="M 104.0 212.0 L 248.0 68.0" stroke="#9fb4c8" stroke-width="2" fill="none"/>
+  <path d="M 152.0 236.0 L 272.0 116.0" stroke="#2f6690" stroke-width="3" fill="none"/>
+  <circle cx="164.0" cy="224.0" r="5.5" fill="#2f6690"/>
+  <circle cx="188.0" cy="200.0" r="5.5" fill="#2f6690"/>
+  <circle cx="212.0" cy="176.0" r="5.5" fill="#2f6690"/>
+  <circle cx="236.0" cy="152.0" r="5.5" fill="#2f6690"/>
+  <circle cx="260.0" cy="128.0" r="5.5" fill="#2f6690"/>
+  <path d="M 176.0 140.0 L 217.4 148.3" stroke="#b2634a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M 227.2 150.2 L 215.5 152.6 L 217.3 143.5 z" fill="#b2634a"/>
+  <path d="M 176.0 140.0 L 142.3 106.3" stroke="#4e5968" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M 135.2 99.2 L 146.2 103.7 L 139.7 110.2 z" fill="#4e5968"/>
+  <path d="M 168.9 147.1 L 161.9 140.0 L 168.9 132.9" stroke="#4e5968" stroke-width="1.3" fill="none"/>
+  <circle cx="176" cy="140" r="3.5" fill="#1f2733"/>
+  <text x="256" y="72" text-anchor="start" class="body">A</text>
+  <text x="282" y="122" text-anchor="start" class="body bluetext">A + s</text>
+  <text x="208" y="137" text-anchor="middle" class="body">s</text>
+  <text x="127" y="101" text-anchor="end" class="body">v</text>
+  <text x="176" y="266" text-anchor="middle" class="small">every string has the same inner product with v</text>
+  <text x="570" y="22" text-anchor="middle" class="title">Hadamard basis</text>
+  <path d="M 498.0 68.0 L 642.0 212.0" stroke="#9fb4c8" stroke-width="2" fill="none"/>
+  <path d="M 546.0 44.0 L 666.0 164.0" stroke="#2f6690" stroke-width="3" fill="none"/>
+  <circle cx="558.0" cy="56.0" r="5.5" fill="#2f6690"/>
+  <circle cx="582.0" cy="80.0" r="5.5" fill="#2f6690"/>
+  <circle cx="606.0" cy="104.0" r="5.5" fill="#2f6690"/>
+  <circle cx="630.0" cy="128.0" r="5.5" fill="#2f6690"/>
+  <circle cx="654.0" cy="152.0" r="5.5" fill="#2f6690"/>
+  <path d="M 570.0 140.0 L 611.4 131.7" stroke="#b2634a" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M 621.2 129.8 L 611.3 136.5 L 609.5 127.4 z" fill="#b2634a"/>
+  <path d="M 570.0 140.0 L 536.3 173.7" stroke="#4e5968" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M 529.2 180.8 L 533.7 169.8 L 540.2 176.3 z" fill="#4e5968"/>
+  <path d="M 562.9 132.9 L 555.9 140.0 L 562.9 147.1" stroke="#4e5968" stroke-width="1.3" fill="none"/>
+  <circle cx="570" cy="140" r="3.5" fill="#1f2733"/>
+  <text x="650" y="218" text-anchor="start" class="body">A<tspan baseline-shift="super" font-size="12">⊥</tspan></text>
+  <text x="676" y="168" text-anchor="start" class="body bluetext">A<tspan baseline-shift="super" font-size="12">⊥</tspan> + t</text>
+  <text x="602" y="155" text-anchor="middle" class="body">t</text>
+  <text x="521" y="189" text-anchor="end" class="body">u</text>
+  <text x="570" y="266" text-anchor="middle" class="small">every string has the same inner product with u</text>
+  <path d="M 350 140 H 420" class="both"/>
+  <text x="385" y="128" text-anchor="middle" class="small">same state</text>
+</svg>
